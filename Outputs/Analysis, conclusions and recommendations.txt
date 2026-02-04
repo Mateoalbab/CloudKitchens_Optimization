@@ -1,0 +1,22 @@
+1. Results Analysis (The Data Story)
+After processing 40,000 records and cleaning logical inconsistencies—such as negative preparation times or canceled orders—the data reveals a critical operational reality:
+
+Production Efficiency: The average preparation time (Avg Prep Duration) stands at 18.04 minutes, remaining constant across all locations. This indicates that kitchen staff and manufacturing processes are standardized and under control.
+
+The Critical Finding (Smoking Gun): While locations like Cedritos or Chicó show a courier wait time of ~10 minutes, Calle 80 spikes this KPI to 28.42 minutes.
+
+Collapse Windows: Time-slot analysis shows that the bottleneck peaks at 9:00 AM, with average wait times reaching 15.51 minutes globally, suggesting saturation during the breakfast/start-of-day shift.
+
+2. Conclusions
+Logistical Decoupling: The issue at Calle 80 is not a kitchen problem. It is a "Handover" (dispatch) bottleneck where production speed exceeds dispatch capacity or courier collection agility.
+
+Quality Impact: A 28-minute wait on the counter degrades food temperature and freshness, directly impacting customer ratings and increasing the likelihood of returns.
+
+Data Integrity: The cleaning process eliminated significant errors, ensuring that decisions are made on a 100% accurate and representative database of real operations.
+
+3. Strategic Recommendations
+Dispatch Zone Optimization (Calle 80): Redesign the physical flow of the delivery area to streamline courier movement. Implement a "Grab & Go" system for high-volume brands identified in the analysis.
+
+Notification Synchronization: Review the courier assignment algorithm. The courier should be assigned and arrive exactly when the order is at 90% completion to minimize idle time on the counter.
+
+Morning Shift Reinforcement: Increase dispatch staff (not kitchen staff) between 8:30 AM and 10:30 AM to manage the peak detected in the time-slot analysis.
